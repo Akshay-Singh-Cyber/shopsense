@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# data and trained models are large
+data/raw/
+data/processed/
+models/*.joblib
+
+reports/agent_eval_cases.csv
+
+.vscode/
+.idea/
+.DS_Store

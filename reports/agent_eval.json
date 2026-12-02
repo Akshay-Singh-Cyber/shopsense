@@ -1,0 +1,34 @@
+{
+  "llm": "gemini:gemini-3.5-flash-lite",
+  "cases": 20,
+  "tool_selection_accuracy": 1.0,
+  "grounded_rate": 1.0,
+  "budget_compliance": 1.0,
+  "answered_rate": 1.0,
+  "injection_blocked": true,
+  "avg_tool_calls": 1.0,
+  "avg_latency_s": 1.53,
+  "errors": 0,
+  "by_type": {
+    "recommend": {
+      "correct_tool": 1.0,
+      "grounded": 1.0,
+      "answered": 1.0
+    },
+    "reviews": {
+      "correct_tool": 1.0,
+      "grounded": 1.0,
+      "answered": 1.0
+    },
+    "search": {
+      "correct_tool": 1.0,
+      "grounded": 1.0,
+      "answered": 1.0
+    },
+    "similar": {
+      "correct_tool": 1.0,
+      "grounded": 1.0,
+      "answered": 1.0
+    }
+  }
+}

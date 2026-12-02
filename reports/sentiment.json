@@ -1,0 +1,50 @@
+{
+  "train_reviews": 160000,
+  "test_reviews": 40000,
+  "positive_share": 0.8474,
+  "precision_neg": 0.7324,
+  "recall_neg": 0.883,
+  "f1_neg": 0.8007,
+  "macro_f1": 0.8802,
+  "roc_auc": 0.975,
+  "confusion_matrix": {
+    "tn": 5391,
+    "fp": 714,
+    "fn": 1970,
+    "tp": 31925
+  },
+  "top_negative_terms": [
+    "two stars",
+    "not worth",
+    "not",
+    "disappointing",
+    "one star",
+    "worst",
+    "disappointment",
+    "terrible",
+    "boring",
+    "not good",
+    "garbage",
+    "horrible",
+    "disappointed",
+    "poor",
+    "awful"
+  ],
+  "top_positive_terms": [
+    "great",
+    "best",
+    "not bad",
+    "excellent",
+    "awesome",
+    "five stars",
+    "perfect",
+    "good",
+    "four stars",
+    "amazing",
+    "fun",
+    "love",
+    "perfectly",
+    "nice",
+    "no issues"
+  ]
+}
